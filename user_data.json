@@ -1,0 +1,29 @@
+{
+    "abhijit kuamr": {
+        "college": "iit kharagpur",
+        "degree": "industrial and systems engineering",
+        "year": 3,
+        "career_goals": "data science, ai, ml",
+        "has_internship": true,
+        "has_placement": false,
+        "last_updated": "2024-11-03T16:37:05.020324"
+    },
+    "Rohan Kulshreshtha": {
+        "college": "IIT Kharagpur",
+        "degree": "BS",
+        "year": 1,
+        "career_goals": "Software Engineer at a FAANG",
+        "has_internship": true,
+        "has_placement": false,
+        "last_updated": "2024-11-03T19:18:50.716990"
+    },
+    "Harmik Doshi ": {
+        "college": "IIT Kharagpur ",
+        "degree": "Ocean Engineering, B.Tech",
+        "year": 3,
+        "career_goals": "Product Management, Consulting ",
+        "has_internship": true,
+        "has_placement": false,
+        "last_updated": "2024-11-03T20:30:38.694579"
+    }
+}
